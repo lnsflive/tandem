@@ -1,0 +1,20 @@
+{
+  "name": "tandem-penpot-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Penpot plugin spike — direct chat to your own LLM with Penpot Plugin API tool calls.",
+  "scripts": {
+    "manifest": "node ../../scripts/build-plugin-manifest.mjs --tool penpot",
+    "predev": "pnpm manifest",
+    "prebuild": "pnpm manifest",
+    "dev": "vite build --watch & vite preview",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@penpot/plugin-types": "^1.4.2",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "${brand.name}",
+  "description": "${brand.description}",
+  "version": 2,
+  "code": "plugin.js",
+  "icon": "icon.png",
+  "permissions": [
+    "content:read",
+    "content:write",
+    "library:read",
+    "user:read",
+    "allow:localstorage"
+  ]
+}

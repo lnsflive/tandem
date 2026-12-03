@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tandem design tokens",
+  "description": "Design tokens consumed by Tandem. Bound to Tailwind v4 @theme via scripts/build-tokens.mjs and surfaced to the LLM via /api/design-tokens.",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "$schema": { "type": "string" },
+    "_comment": { "type": "string" },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "Display name. Used as the plugin name in plugin manifests." },
+        "description": { "type": "string", "description": "One-sentence description. Used in plugin manifests." },
+        "primary": { "type": "string", "description": "Hex color used as the brand accent. Mirrors the chosen ui.primary scale's 500." }
+      }
+    },
+    "colors": {
+      "type": "object",
+      "description": "Color scales. Each entry is either a hex string (single token) or an object mapping step (50..950) to hex. Nuxt UI's built-in Tailwind scales (slate, gray, zinc, neutral, stone, red, orange, amber, yellow, lime, green, emerald, teal, cyan, sky, blue, indigo, violet, purple, fuchsia, pink, rose) are also available without redefining them.",
+      "additionalProperties": {
+        "oneOf": [
+          { "type": "string" },
+          {
+            "type": "object",
+            "patternProperties": {
+              "^[0-9]+$": { "type": "string" }
+            },
+            "additionalProperties": true
+          }
+        ]
+      }
+    },
+    "fonts": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "radius": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "spacing": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "ui": {
+      "type": "object",
+      "description": "Nuxt UI v4 semantic aliases. Both must reference a color scale (custom or Tailwind built-in).",
+      "properties": {
+        "primary": { "type": "string" },
+        "neutral": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  }
+}

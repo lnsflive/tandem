@@ -1,0 +1,19 @@
+{
+  "name": "${brand.name}",
+  "id": "1648393182744856934",
+  "api": "1.0.0",
+  "main": "code.js",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "documentAccess": "dynamic-page",
+  "editorType": [
+    "figma"
+  ],
+  "ui": "ui.html",
+  "networkAccess": {
+    "allowedDomains": [
+      "*"
+    ],
+    "reasoning": "Tandem connects to the OpenAI-compatible LLM endpoint chosen by the user, including hosted and local providers. The endpoint is configured in plugin settings."
+  }
+}

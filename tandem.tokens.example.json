@@ -1,0 +1,46 @@
+{
+  "$schema": "./tandem.tokens.schema.json",
+  "_comment": "Copy to tandem.tokens.json. Tandem ships an opinion-free default theme — green primary, system fonts, common scales. Run `pnpm tokens:build` after edits to refresh app/assets/css/main.css. Bring in your own brand by importing a preset (see tandem.tokens.presets/) or editing the values below.",
+  "brand": {
+    "name": "Tandem",
+    "description": "AI design pair — chat to inspect and edit the open design file using your own LLM.",
+    "primary": "#00DC82"
+  },
+  "colors": {
+    "green": {
+      "50": "#EFFDF5",
+      "100": "#D9FBE8",
+      "200": "#B3F5D1",
+      "300": "#75EDAE",
+      "400": "#00DC82",
+      "500": "#00C16A",
+      "600": "#00A155",
+      "700": "#007F45",
+      "800": "#016538",
+      "900": "#0A5331",
+      "950": "#052E16"
+    }
+  },
+  "fonts": {
+    "sans": "Public Sans, sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+  },
+  "radius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px"
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px"
+  },
+  "ui": {
+    "_comment": "Nuxt UI v4 semantic aliases. `primary` and `neutral` must reference a color scale name above (or a Tailwind built-in like `slate`).",
+    "primary": "green",
+    "neutral": "slate"
+  }
+}

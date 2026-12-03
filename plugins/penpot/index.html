@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tandem</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%2300dc82'/></svg>" />
+  <link rel="stylesheet" href="/src/ui.css" />
+</head>
+<body data-theme="dark">
+  <header>
+    <div class="brand"><span class="dot"></span>Tandem</div>
+    <button id="settings-toggle" class="icon-btn" aria-label="Settings">⚙</button>
+  </header>
+
+  <section id="settings-panel" hidden>
+    <label>
+      <span>LLM base URL</span>
+      <input id="llm-url" type="url" placeholder="https://llm.example.com:8000/v1" />
+    </label>
+    <label>
+      <span>Model</span>
+      <input id="llm-model" type="text" placeholder="model-id" />
+    </label>
+    <label>
+      <span>API key (optional)</span>
+      <input id="llm-key" type="password" />
+    </label>
+    <button id="settings-save">Save</button>
+  </section>
+
+  <section id="context"></section>
+  <main id="messages" aria-live="polite"></main>
+
+  <form id="composer">
+    <textarea id="input" rows="2" placeholder="Ask Tandem… (Enter to send, Shift+Enter for newline)"></textarea>
+    <button type="submit" id="send">Send</button>
+  </form>
+
+  <script type="module" src="/src/ui.ts"></script>
+</body>
+</html>

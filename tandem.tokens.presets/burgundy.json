@@ -1,0 +1,64 @@
+{
+  "$schema": "../tandem.tokens.schema.json",
+  "_comment": "Example burgundy brand preset \u2014 a generic burgundy palette + standard status colors. Demonstrates how a non-default preset is structured. Copy this file and edit, or apply with `pnpm tokens:preset burgundy`. Replace with your own palette before shipping.",
+  "brand": {
+    "name": "Burgundy",
+    "description": "AI design pair (burgundy example) — chat to inspect and edit the open design file.",
+    "primary": "#8B1F1E"
+  },
+  "colors": {
+    "_comment": "Burgundy primary, derived 50\u2013950 scale. Status colors are the standard Tailwind defaults so any project can adopt without conflict.",
+    "burgundy": {
+      "50": "#FDF2F2",
+      "100": "#FCE0E0",
+      "200": "#F8C0C0",
+      "300": "#F09898",
+      "400": "#E16464",
+      "500": "#C73838",
+      "600": "#A82424",
+      "700": "#8B1F1E",
+      "800": "#761010",
+      "900": "#5C0E0E",
+      "950": "#330808"
+    },
+    "statusgreen": {
+      "_comment": "Status: positive. Tailwind green-600 by default.",
+      "500": "#16A34A"
+    },
+    "statusamber": {
+      "_comment": "Status: warning. Tailwind amber-600.",
+      "500": "#D97706"
+    },
+    "statusred": {
+      "_comment": "Status: negative. Tailwind red-600.",
+      "500": "#DC2626"
+    },
+    "statusblue": {
+      "_comment": "Status: info. Tailwind blue-500.",
+      "500": "#3B82F6"
+    }
+  },
+  "fonts": {
+    "_comment": "System font stack with a serif fallback for content surfaces.",
+    "sans": "system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+  },
+  "radius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px"
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px"
+  },
+  "ui": {
+    "_comment": "Nuxt UI semantic mappings. `primary` and `neutral` reference scale names defined above (or any built-in Tailwind scale).",
+    "primary": "burgundy",
+    "neutral": "neutral"
+  }
+}

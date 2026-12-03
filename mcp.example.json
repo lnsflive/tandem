@@ -1,0 +1,41 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema/mcp.json",
+  "_comment": "Copy this file to mcp.json and edit. Tandem reads mcp.json on startup; entries can use ${ENV_VAR} placeholders that resolve from process.env (loaded via .env). Disabled entries are ignored.",
+  "mcpServers": {
+    "penpot": {
+      "_description": "Live Penpot design tool. Requires the Penpot MCP plugin to be connected in the active canvas tab.",
+      "type": "http",
+      "url": "${PENPOT_BASE_URL}/mcp/stream?userToken=${PENPOT_MCP_TOKEN}",
+      "tools": [
+        "high_level_overview",
+        "penpot_api_info",
+        "execute_code",
+        "export_shape"
+      ]
+    },
+    "figma": {
+      "_description": "Figma hosted MCP. OAuth token; user pastes in Tandem Settings (or set FIGMA_MCP_TOKEN).",
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FIGMA_MCP_TOKEN}"
+      },
+      "_disabled": true,
+      "_disabledReason": "Set FIGMA_MCP_TOKEN in .env (or paste in Settings) and flip _disabled to false."
+    },
+    "nuxt": {
+      "_description": "Nuxt docs/scaffolding MCP — composables, modules, examples.",
+      "type": "http",
+      "url": "https://nuxt.com/mcp"
+    },
+    "nuxt-ui": {
+      "_description": "Nuxt UI v4 component reference MCP — props, slots, theme keys.",
+      "type": "http",
+      "url": "https://ui.nuxt.com/mcp"
+    }
+  },
+  "tokens": {
+    "_description": "Path to the Tandem design tokens file. Tokens are surfaced to the LLM and bound to Tailwind v4 @theme via app/assets/css/main.css. Run `pnpm tokens:build` after edits.",
+    "path": "tandem.tokens.json"
+  }
+}

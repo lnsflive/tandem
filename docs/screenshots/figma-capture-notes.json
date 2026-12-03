@@ -1,0 +1,87 @@
+{
+  "scenario": "Live Tandem request changes purple dashboard accents to emerald; task-row backgrounds preserved.",
+  "source_checkout_sha": "4fff639c5b18392765ad51d4e8cf64bcfa8dc66a",
+  "build_provenance": "Existing local development build; checkout SHA does not independently prove bundle provenance.",
+  "capture": "Figma window only, native screen recording",
+  "edit": "Idle time removed with hard cuts; retained segments run at original speed.",
+  "screenshots_source_seconds": {
+    "figma-context.png": 8,
+    "figma-action.png": 20,
+    "figma-result.png": 44,
+    "figma-demo-poster.png": 44
+  },
+  "known_limitations": [
+    "Plugin displays literal Markdown in assistant response.",
+    "Figma selection outline and small magenta caret remain visible."
+  ],
+  "files": {
+    "figma-action.png": {
+      "bytes": 346867,
+      "sha256": "7796c9f4aeaebdd03f35a3d5dc2afc565194706bbafdda6f41a0c42e966f29f4"
+    },
+    "figma-context.png": {
+      "bytes": 246461,
+      "sha256": "7712d33802e9f29d8a746a7bf6084dd3114f9b645843e2535f79cf14572c012a"
+    },
+    "figma-demo-loop.gif": {
+      "bytes": 204895,
+      "sha256": "71b09e257bad245d781a678660c06423972795876f49cfeb0778fa410ba145cb"
+    },
+    "figma-demo-poster.png": {
+      "bytes": 333561,
+      "sha256": "5482d25b513e3805ae452d3b645784b99c260457ddc1ac808745899f399ad6ea"
+    },
+    "figma-result.png": {
+      "bytes": 431438,
+      "sha256": "d5e4eeeeb8a71e1cb905cfbb99efa93e0d83d33da3c56d7ddeba0b33b4b282b1"
+    },
+    "figma-step-changed.png": {
+      "bytes": 348919,
+      "sha256": "f838476f25c159ffaa8bc657cc56d2e99ca669ea90a51226652c892456a06197"
+    },
+    "figma-step-processing.png": {
+      "bytes": 346867,
+      "sha256": "7796c9f4aeaebdd03f35a3d5dc2afc565194706bbafdda6f41a0c42e966f29f4"
+    },
+    "figma-step-results.png": {
+      "bytes": 431438,
+      "sha256": "d5e4eeeeb8a71e1cb905cfbb99efa93e0d83d33da3c56d7ddeba0b33b4b282b1"
+    },
+    "figma-step-typed.png": {
+      "bytes": 274302,
+      "sha256": "4cd32aeda6b312132e72a4568393c864995c7f4d3c0d52cc730703fd4b31f83f"
+    },
+    "figma-demo.mp4": {
+      "bytes": 129773,
+      "sha256": "120b2a06fed0211b0fa564d1d60b9870072004d038946beca7b0580d337e01b0"
+    }
+  },
+  "capture_date": "2026-12-03",
+  "video_source_ranges_seconds": [
+    [
+      12,
+      14
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      23,
+      25
+    ],
+    [
+      42,
+      45
+    ]
+  ],
+  "duration_seconds": 8,
+  "gif_frame_source_seconds": [
+    13,
+    20,
+    26,
+    44
+  ],
+  "gif_hold_seconds": 2,
+  "gif_loops": "forever"
+}

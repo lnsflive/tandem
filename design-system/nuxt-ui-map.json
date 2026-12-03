@@ -1,0 +1,12 @@
+{
+  "Button": "UButton",
+  "Input": "UInput",
+  "Card": "UCard",
+  "Modal": "UModal",
+  "Select": "USelect",
+  "Checkbox": "UCheckbox",
+  "Badge": "UBadge",
+  "Alert": "UAlert",
+  "Tabs": "UTabs",
+  "Table": "UTable"
+}

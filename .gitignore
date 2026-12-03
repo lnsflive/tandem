@@ -1,0 +1,46 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Local package-manager configuration
+.npmrc
+
+# Local Tandem config (copy from *.example.* to enable)
+mcp.json
+tandem.tokens.json
+
+# Generated plugin manifests (rendered from manifest.template.json + tokens)
+plugins/penpot/public/manifest.json
+plugins/figma/manifest.json
+plugins/figma/code.js
+plugins/figma/ui.js
+plugins/figma/ui.css
+
+# Playwright artifacts
+test-results
+playwright-report
+
+# Private deployment overlays and personal editor setup
+provisioning/
+.cursor/

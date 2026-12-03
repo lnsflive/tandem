@@ -1,0 +1,20 @@
+{
+  "wrappers": [
+    {
+      "name": "UButton",
+      "description": "Primary action button — prefer over raw rectangles with text.",
+      "when": "Any clickable primary or secondary action."
+    },
+    {
+      "name": "UInput",
+      "description": "Text input field with label and validation states.",
+      "when": "Collecting user text input."
+    },
+    {
+      "name": "UCard",
+      "description": "Grouped content container with optional header and footer.",
+      "when": "Grouping related UI sections."
+    }
+  ],
+  "preferOrder": ["approved-component", "nuxt-ui-primitive", "raw-layout"]
+}
