@@ -106,3 +106,7 @@ The earlier browser-companion captures remain in `docs/screenshots/chat.png`,
 `commands.png`, and `settings.png`. Those use illustrative preloaded chat.
 To refresh them, start the companion on port 3101 and run
 `node scripts/capture-portfolio.mjs`.
+
+## Cover artwork
+
+[Project cover artwork and provenance](docs/cover-art/README.md). Gameplay and application screenshots remain separate from the illustrated cover.
